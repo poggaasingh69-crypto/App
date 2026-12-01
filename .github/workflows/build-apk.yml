@@ -18,9 +18,9 @@ jobs:
         with:
           gradle-version: "8.7"
       - name: Download project zip
-        run: curl -L -o /tmp/project.zip "https://muse.ai/files/1474731955719767/2221235168830042/3wiuvl9fsr5beyacy68rhlg0/efootball-companion-app.zip" && unzip -q /tmp/project.zip -d /tmp/project && ls /tmp/project/efootball-companion-app
+        run: curl -L -o /tmp/project.zip "https://muse.ai/files/1474731955719767/3371708276549981/mhxtstl6stqa6p400ze07rbf/efootball-companion-app.zip" && unzip -q /tmp/project.zip -d /tmp/project && ls /tmp/project/efootball-companion-app
       - name: Build debug APK
-        run: cd /tmp/project/efootball-companion-app && gradle :app:assembleDebug --stacktrace
+        run: cd /tmp/project/efootball-companion-app && gradle:app:assembleDebug --stacktrace
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
